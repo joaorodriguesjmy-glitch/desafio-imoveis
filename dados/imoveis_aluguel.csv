@@ -1,0 +1,329 @@
+id_anuncio,bairro,tipo,quartos,area_m2,mobiliado,aceita_pet,aluguel,condominio
+1,Calhau,Casa,4,99.0,Sim,Não,"R$ 4.570,00",0.0
+2,Turu,Apartamento,3,93.0,Não,Sim,"R$ 1.930,00",220.0
+3,Ponta d'Areia,Kitnet,1,25.0,Não,Não,"R$ 1.270,00",310.0
+4,Turu,Apartamento,2,60.0,Não,Não,"R$ 1.200,00",290.0
+5,Anil,Casa,3,87.0,Não,Sim,"R$ 1.250,00",0.0
+6,Turu,Apartamento,4,121.0,Não,Sim,"R$ 3.070,00",430.0
+7,Turu,Kitnet,1,27.0,Não,Não,"R$ 680,00",590.0
+8,Turu,Apartamento,2,83.0,sim,Não,"R$ 2.100,00",320.0
+9,Ponta d'Areia,Apartamento,2,59.0,Não,Sim,"R$ 2.460,00",190.0
+10,Turu,Apartamento,2,61.0,Não,Não,"R$ 1.240,00",400.0
+11,Anil,Casa,3,103.0,Não,Sim,"R$ 1.500,00",0.0
+12,Anil,Apartamento,4,121.0,Não,Sim,"R$ 1.990,00",260.0
+13,Centro,Kitnet,1,,Não,Sim,"R$ 520,00",250.0
+14,Turu,Kitnet,1,35.0,Não,Não,"R$ 800,00",460.0
+15,Calhau,Kitnet,1,32.0,Sim,Não,"R$ 2.130,00",350.0
+16,Turu,Apartamento,2,75.0,Sim,Não,"R$ 1.720,00",430.0
+17,Calhau,Casa,1,45.0,Não,Não,"R$ 2.350,00",0.0
+18,Ponta d'Areia,Apartamento,1,43.0,Não,Não,"R$ 1.960,00",
+19,Cohama,Apartamento,3,69.0,Não,Sim,"R$ 1.450,00",450.0
+20,Ponta d'Areia,Apartamento,2,71.0,Não,Sim,"R$ 3.290,00",
+21,Cohama,Apartamento,1,43.0,Sim,Não,"R$ 1.190,00",440.0
+22,Renascença,Apartamento,4,149.0,Sim,Não,"R$ 5.810,00",480.0
+23,Centro,Apartamento,1,50.0,Não,Não,"R$ 1.070,00",330.0
+24,Ponta d'Areia,Casa,3,86.0,Não,Não,"R$ 3.720,00",0.0
+25,Calhau,Apartamento,3,82.0,Não,Não,"R$ 3.100,00",80.0
+26,Centro,Kitnet,1,33.0,Sim,Não,"R$ 1.020,00",290.0
+27,Ponta da Areia,Kitnet,1,33.0,Não,Não,"R$ 1.520,00",390.0
+28,Calhau,Kitnet,1,27.0,Sim,Não,"R$ 1.880,00",390.0
+29,Cohama,Apartamento,1,43.0,nao,Não,"R$ 1.150,00",380.0
+30,Centro,Kitnet,1,26.0,Não,Sim,"R$ 610,00",350.0
+31,Anil,Apartamento,4,86.0,Não,Não,"R$ 1.240,00",210.0
+32,Ponta d'Areia,Kitnet,1,37.0,Não,Sim,"R$ 1.580,00",580.0
+33,Cohama,Casa,2,,Não,Sim,"R$ 1.850,00",0.0
+34,Ponta d'Areia,Apartamento,4,99.0,Não,Não,"R$ 3.210,00",410.0
+35,Ponta d'Areia,Apartamento,4,92.0,Não,Não,"R$ 3.720,00",350.0
+36,Ponta da Areia,Casa,4,96.0,Sim,Não,"R$ 3.860,00",0.0
+37,Calhau,Apartamento,2,55.0,Não,Não,"R$ 2.440,00",
+38,Centro,Kitnet,1,11.0,Não,Não,"R$ 360,00",280.0
+39,Centro,Casa,1,44.0,Não,Não,"R$ 900,00",0.0
+40,Centro,Kitnet,1,34.0,Não,Sim,"R$ 870,00",350.0
+41,Cohab,Casa,3,103.0,Não,Não,"R$ 1.510,00",0.0
+42,Cohab,Kitnet,1,27.0,Sim,Não,"R$ 700,00",280.0
+43,Anil,Casa,3,,Não,Não,"R$ 1.430,00",0.0
+44,Centro,Kitnet,1,20.0,Sim,Sim,"R$ 630,00",410.0
+45,Anil,Apartamento,3,86.0,Não,Não,"R$ 1.690,00",400.0
+46,Cohab,Apartamento,3,97.0,Não,Sim,"R$ 1.570,00",170.0
+47,Ponta d'Areia,Apartamento,3,98.0,Não,Sim,"R$ 3.580,00",390.0
+48,Anil,Apartamento,2,65.0,Não,Não,"R$ 1.240,00",310.0
+49,Anil,Apartamento,4,90.0,Não,Não,"R$ 1.750,00",390.0
+50,Anil,Apartamento,4,108.0,Não,Sim,"R$ 1.720,00",360.0
+51,Renascença,Casa,1,39.0,sim,Não,"R$ 2.270,00",0.0
+52,Anil,Apartamento,2,71.0,Não,Não,"R$ 1.300,00",480.0
+53,Cohama,Apartamento,1,44.0,Sim,Não,"R$ 1.710,00",410.0
+54,Turu,Kitnet,1,27.0,Não,Não,"R$ 560,00",300.0
+55,Ponta d'Areia,Casa,3,85.0,Não,Sim,"R$ 4.250,00",0.0
+56,Ponta d'Areia,Apartamento,1,46.0,Não,Não,"R$ 2.810,00",490.0
+57,Centro,Apartamento,3,90.0,Não,Não,"R$ 1.480,00",400.0
+58,Turu,Casa,2,61.0,Não,Não,"R$ 1.280,00",0.0
+59,Cohama,Casa,4,104.0,Sim,Sim,"R$ 3.180,00",0.0
+60,Anil,Apartamento,1,41.0,Sim,Sim,"R$ 910,00",520.0
+61,Cohab,Casa,4,,Não,Sim,"R$ 1.930,00",0.0
+62,Renascenca,Casa,4,128.0,Não,Sim,"R$ 4.520,00",0.0
+63,Anil,Casa,1,52.0,Não,Não,"R$ 910,00",0.0
+64,Cohab,Apartamento,2,59.0,Não,Não,"R$ 1.240,00",390.0
+65,Turu,Apartamento,2,,Não,Não,"R$ 1.320,00",260.0
+66,Cohama,Apartamento,2,75.0,Não,Não,"R$ 2.160,00",370.0
+67,Renascença,Casa,2,67.0,Não,Não,"R$ 2.750,00",0.0
+68,Ponta d'Areia,Apartamento,2,75.0,Não,Sim,"R$ 3.420,00",310.0
+69,Ponta d'Areia,Casa,1,50.0,Sim,Sim,"R$ 3.060,00",0.0
+70,Renascenca,Kitnet,1,23.0,Sim,Não,"R$ 1.360,00",510.0
+71,Ponta d'Areia,Apartamento,3,,Não,Não,"R$ 3.400,00",520.0
+72,Centro,Kitnet,1,39.0,Não,Sim,"R$ 810,00",260.0
+73,Renascença,Casa,1,45.0,sim,Não,"R$ 1.880,00",0.0
+74,Cohab,Casa,4,101.0,Não,Não,"R$ 2.010,00",0.0
+75,Cohab,Apartamento,1,47.0,Sim,Sim,"R$ 940,00",340.0
+76,Ponta d'Areia,Casa,4,113.0,Sim,Sim,"R$ 5.740,00",0.0
+77,Cohab,Apartamento,3,81.0,Sim,Sim,"R$ 1.580,00",640.0
+78,Cohab,Kitnet,1,34.0,Não,Sim,"R$ 760,00",390.0
+79,Renascença,Casa,1,39.0,Não,Sim,"R$ 1.550,00",0.0
+80,Anil,Apartamento,3,100.0,nao,Não,"R$ 2.000,00",410.0
+81,Ponta da Areia,Casa,2,76.0,Não,Sim,"R$ 3.500,00",0.0
+81,Ponta da Areia,Casa,2,76.0,Não,Sim,"R$ 3.500,00",0.0
+82,Ponta d'Areia,Kitnet,1,39.0,Não,Não,"R$ 2.040,00",240.0
+83,Cohab,Casa,1,51.0,Não,Sim,"R$ 930,00",0.0
+84,Cohab,Apartamento,1,47.0,Não,Sim,"R$ 850,00",500.0
+85,Anil,Apartamento,3,82.0,Não,Sim,"R$ 1.170,00",400.0
+86,Anil,Kitnet,1,35.0,Não,Sim,"R$ 730,00",430.0
+86,Anil,Kitnet,1,35.0,Não,Sim,"R$ 730,00",430.0
+87,Anil,Casa,1,54.0,Não,Sim,"R$ 840,00",
+88,Ponta d'Areia,Casa,4,113.0,Não,Não,"R$ 4.730,00",0.0
+89,Anil,Apartamento,4,111.0,Não,Não,"R$ 1.580,00",290.0
+90,Calhau,Apartamento,4,112.0,Não,Não,"R$ 4.270,00",160.0
+91,Centro,Apartamento,1,47.0,Não,Não,"R$ 860,00",130.0
+92,Turu,Casa,1,56.0,Não,Não,"R$ 1.280,00",0.0
+93,Cohab,Apartamento,1,50.0,Não,Não,"R$ 820,00",420.0
+94,Cohama,Kitnet,1,22.0,Não,Não,"R$ 750,00",350.0
+95,Cohama,Apartamento,3,86.0,Não,Sim,"R$ 2.080,00",590.0
+96,Anil,Apartamento,4,112.0,Não,Não,"R$ 1.530,00",310.0
+97,Renascenca,Casa,3,78.0,Não,Não,"R$ 2.670,00",0.0
+98,Calhau,Apartamento,2,65.0,Sim,Sim,"R$ 3.460,00",220.0
+99,Calhau,Apartamento,2,71.0,Sim,Não,"R$ 2.920,00",570.0
+100,Ponta d'Areia,Apartamento,2,64.0,Não,Sim,"R$ 2.660,00",380.0
+101,Cohama,Apartamento,1,40.0,Sim,Não,"R$ 930,00",380.0
+102,Renascença,Casa,1,53.0,Não,Sim,"R$ 2.480,00",0.0
+103,Renascença,Casa,2,65.0,Sim,Sim,"R$ 3.370,00",0.0
+104,Renascença,Kitnet,1,27.0,Não,Sim,"R$ 1.300,00",420.0
+105,Ponta d'Areia,Apartamento,4,98.0,Não,Sim,"R$ 4.180,00",240.0
+106,Anil,Casa,2,75.0,Não,Não,"R$ 1.210,00",0.0
+107,Cohama,Kitnet,1,35.0,Não,Sim,"R$ 1.240,00",330.0
+108,Cohab,Casa,2,66.0,Sim,Não,"R$ 1.400,00",0.0
+109,Calhau,Casa,2,72.0,Sim,Não,"R$ 3.340,00",0.0
+110,Cohab,Apartamento,3,,Não,Sim,"R$ 1.310,00",510.0
+111,Ponta d'Areia,Casa,3,,Não,Sim,"R$ 4.730,00",0.0
+111,Ponta d'Areia,Casa,3,,Não,Sim,"R$ 4.730,00",0.0
+112,Cohama,Apartamento,2,81.0,Não,Sim,"R$ 2.150,00",360.0
+113,Anil,Casa,4,105.0,Não,Não,"R$ 1.770,00",0.0
+114,Centro,Casa,2,63.0,Não,Não,"R$ 1.310,00",0.0
+115,Renascença,Kitnet,1,23.0,Não,Sim,"R$ 1.340,00",
+116,Turu,Kitnet,1,32.0,Sim,Sim,"R$ 820,00",220.0
+117,Ponta d'Areia,Apartamento,3,84.0,Não,Sim,"R$ 3.210,00",290.0
+118,Cohama,Casa,1,50.0,Não,Sim,"R$ 1.340,00",0.0
+119,Anil,Apartamento,3,103.0,Sim,Sim,"R$ 2.040,00",450.0
+120,Anil,Apartamento,1,43.0,Sim,Sim,"R$ 990,00",360.0
+121,Anil,Casa,4,92.0,Não,Não,"R$ 1.470,00",0.0
+122,Renascença,Apartamento,2,73.0,Não,Sim,"R$ 2.740,00",400.0
+123,Cohama,Casa,2,80.0,Não,Não,"R$ 2.020,00",0.0
+124,Centro,Casa,1,43.0,Não,Não,"R$ 960,00",0.0
+124,Centro,Casa,1,43.0,Não,Não,"R$ 960,00",0.0
+125,Cohab,Apartamento,2,77.0,Não,Sim,"R$ 1.430,00",260.0
+126,Turu,Apartamento,1,47.0,Não,Não,"R$ 1.340,00",480.0
+127,Calhau,Apartamento,4,122.0,Sim,Não,"R$ 5.810,00",360.0
+128,Calhau,Apartamento,3,106.0,Não,Sim,"R$ 4.280,00",220.0
+129,Renascença,Casa,2,66.0,Sim,Não,"R$ 2.780,00",0.0
+130,Calhau,Apartamento,1,40.0,Não,Não,"R$ 1.890,00",320.0
+131,Centro,Kitnet,1,34.0,Não,Não,"R$ 680,00",280.0
+132,Renascença,Apartamento,2,64.0,Não,Não,"R$ 2.650,00",550.0
+132,Renascença,Apartamento,2,64.0,Não,Não,"R$ 2.650,00",550.0
+133,Cohab,Apartamento,1,50.0,Não,Não,"R$ 1.140,00",290.0
+133,Cohab,Apartamento,1,50.0,Não,Não,"R$ 1.140,00",290.0
+134,Cohama,Kitnet,1,36.0,Não,Sim,"R$ 1.210,00",320.0
+135,Renascença,Apartamento,2,61.0,Não,Não,"R$ 2.450,00",580.0
+136,Cohab,Apartamento,3,85.0,Não,Sim,"R$ 1.350,00",
+137,Turu,Apartamento,4,131.0,Não,Não,"R$ 2.460,00",470.0
+138,Renascença,Casa,3,79.0,Não,Sim,"R$ 3.120,00",0.0
+139,Centro,Apartamento,4,120.0,Não,Não,"R$ 2.200,00",270.0
+140,Ponta d'Areia,Casa,4,91.0,Não,Sim,"R$ 3.290,00",0.0
+141,Cohab,Apartamento,3,122.0,Não,Não,"R$ 1.800,00",130.0
+142,Ponta d'Areia,Apartamento,4,79.0,Não,Não,"R$ 2.430,00",440.0
+143,Cohama,Casa,2,73.0,Sim,Não,"R$ 2.490,00",0.0
+144,Centro,Casa,1,48.0,Não,Sim,"R$ 1.070,00",0.0
+145,Calhau,Casa,1,43.0,Sim,Não,"R$ 2.050,00",0.0
+146,Turu,Apartamento,4,103.0,Não,Não,"R$ 2.160,00",470.0
+147,Centro,Apartamento,4,113.0,Não,Sim,"R$ 1.780,00",350.0
+148,Ponta d'Areia,Apartamento,3,89.0,Não,Sim,"R$ 3.370,00",440.0
+149,Turu,Apartamento,3,84.0,Não,Não,"R$ 2.060,00",240.0
+150,Cohab,Kitnet,1,37.0,Não,Não,"R$ 820,00",240.0
+151,Anil,Apartamento,1,38.0,Não,Não,"R$ 610,00",
+152,Cohama,Kitnet,1,34.0,Sim,Sim,"R$ 1.200,00",200.0
+153,Calhau,Apartamento,1,48.0,Não,Sim,"R$ 2.260,00",480.0
+154,Anil,Apartamento,4,134.0,Sim,Não,"R$ 2.730,00",440.0
+155,Cohama,Apartamento,3,82.0,Não,Sim,"R$ 2.030,00",500.0
+156,Centro,Apartamento,2,64.0,Não,Não,"R$ 1.270,00",360.0
+157,Turu,Kitnet,1,33.0,Não,Não,"R$ 880,00",500.0
+158,Centro,Apartamento,2,67.0,Sim,Sim,"R$ 1.490,00",560.0
+159,Cohama,Apartamento,3,102.0,Não,Não,"R$ 2.290,00",540.0
+160,Cohama,Kitnet,1,27.0,Sim,Não,"R$ 1.070,00",500.0
+161,Turu,Casa,3,87.0,Não,Não,"R$ 1.580,00",0.0
+162,Centro,Casa,1,46.0,Sim,Sim,"R$ 1.410,00",0.0
+163,Calhau,Apartamento,4,116.0,Não,Sim,"R$ 4.400,00",470.0
+164,Cohama,Apartamento,3,106.0,Sim,Não,"R$ 2.760,00",220.0
+165,Cohab,Kitnet,1,34.0,Não,Não,"R$ 610,00",310.0
+166,Anil,Apartamento,2,67.0,Não,Não,"R$ 1.180,00",260.0
+167,Renascença,Apartamento,2,68.0,Não,Não,"R$ 2.720,00",240.0
+168,Centro,Apartamento,4,111.0,Não,Sim,"R$ 1.650,00",490.0
+169,Cohab,Kitnet,1,24.0,Não,Sim,"R$ 510,00",530.0
+170,Centro,Apartamento,1,50.0,Não,Sim,"R$ 1.060,00",310.0
+171,Cohama,Apartamento,3,84.0,Sim,Sim,"R$ 2.950,00",410.0
+172,Turu,Casa,4,80.0,sim,Não,"R$ 2.310,00",0.0
+173,Centro,Apartamento,4,151.0,Sim,Não,"R$ 3.020,00",310.0
+174,Calhau,Apartamento,2,62.0,Não,Não,"R$ 1.900,00",360.0
+175,Cohama,Kitnet,1,38.0,Não,Sim,"R$ 1.100,00",180.0
+176,Renascença,Casa,2,68.0,Sim,Não,"R$ 3.140,00",0.0
+177,Cohab,Apartamento,2,74.0,Não,Não,"R$ 1.230,00",
+178,Anil,Casa,4,119.0,Não,Não,"R$ 1.890,00",0.0
+179,Renascença,Apartamento,3,87.0,Não,Não,"R$ 3.030,00",380.0
+180,Centro,Apartamento,4,135.0,Não,Sim,"R$ 1.920,00",450.0
+181,Renascença,Casa,2,62.0,Não,Não,"R$ 1.740,00",0.0
+182,Renascença,Apartamento,3,109.0,Não,Sim,"R$ 3.270,00",130.0
+183,Turu,Kitnet,1,35.0,sim,Não,"R$ 960,00",130.0
+184,Cohab,Casa,3,109.0,Não,Não,"R$ 1.880,00",0.0
+185,Renascença,Apartamento,2,81.0,Sim,Não,"R$ 3.800,00",
+186,Cohab,Apartamento,1,48.0,Não,Sim,"R$ 1.040,00",510.0
+187,Cohama,Casa,2,81.0,Não,Sim,"R$ 1.860,00",0.0
+188,Cohama,Casa,2,65.0,Não,Não,"R$ 1.980,00",0.0
+189,Centro,Kitnet,1,39.0,Não,Não,"R$ 830,00",490.0
+190,Calhau,Kitnet,1,33.0,Sim,Não,"R$ 1.660,00",390.0
+191,Cohab,Casa,2,75.0,nao,Não,"R$ 1.450,00",0.0
+192,Renascença,Apartamento,4,128.0,Não,Não,"R$ 4.620,00",370.0
+193,Centro,Apartamento,2,73.0,Sim,Sim,"R$ 1.940,00",170.0
+194,Anil,Apartamento,3,116.0,Não,Sim,"R$ 1.540,00",360.0
+195,Ponta d'Areia,Kitnet,1,30.0,Não,Não,"R$ 1.320,00",630.0
+196,Centro,Apartamento,2,52.0,Sim,Não,"R$ 1.470,00",270.0
+197,Centro,Casa,1,40.0,Não,Não,"R$ 750,00",0.0
+198,Calhau,Apartamento,1,44.0,Não,Sim,"R$ 1.980,00",110.0
+199,Turu,Casa,4,92.0,Sim,Não,"R$ 2.780,00",0.0
+200,Ponta d'Areia,Apartamento,2,56.0,Sim,Não,"R$ 2.910,00",360.0
+201,Ponta d'Areia,Kitnet,1,33.0,Não,Não,"R$ 1.590,00",480.0
+202,Ponta d'Areia,Kitnet,1,34.0,Não,Não,"R$ 1.680,00",280.0
+203,Renascença,Apartamento,1,48.0,Não,Sim,"R$ 2.040,00",220.0
+204,Cohab,Apartamento,1,52.0,Não,Sim,"R$ 1.150,00",450.0
+205,Cohama,Apartamento,4,113.0,Não,Não,"R$ 2.530,00",330.0
+206,Turu,Casa,1,46.0,sim,Não,"R$ 1.320,00",0.0
+207,Cohab,Apartamento,3,79.0,Não,Não,"R$ 1.480,00",
+208,Centro,Apartamento,1,47.0,Não,Não,"R$ 1.050,00",470.0
+209,Ponta d'Areia,Casa,2,67.0,Não,Não,"R$ 3.020,00",
+210,Centro,Casa,1,47.0,Não,Sim,"R$ 950,00",
+211,Calhau,Casa,3,85.0,Não,Sim,"R$ 3.700,00",0.0
+212,Anil,Casa,3,79.0,Não,Sim,"R$ 1.300,00",0.0
+213,Centro,Casa,4,123.0,Sim,Não,"R$ 2.380,00",0.0
+214,Renascença,Apartamento,1,46.0,Não,Sim,"R$ 1.780,00",240.0
+215,Renascença,Apartamento,4,104.0,Não,Não,"R$ 3.210,00",340.0
+216,Anil,Casa,2,64.0,Não,Não,"R$ 910,00",0.0
+217,Calhau,Apartamento,4,82.0,Sim,Sim,"R$ 3.680,00",
+218,Anil,Casa,3,81.0,Não,Sim,"R$ 1.290,00",0.0
+219,Ponta d'Areia,Casa,1,49.0,Sim,Não,"R$ 3.000,00",0.0
+220,Ponta d'Areia,Apartamento,3,93.0,Sim,Sim,"R$ 4.030,00",380.0
+221,Cohab,Casa,2,75.0,Não,Não,"R$ 1.540,00",0.0
+222,Cohama,Casa,2,81.0,Sim,Sim,"R$ 1.710,00",0.0
+223,Cohama,Casa,4,82.0,Não,Não,"R$ 1.920,00",
+224,Ponta d'Areia,Apartamento,3,84.0,Não,Não,"R$ 3.540,00",400.0
+225,Calhau,Apartamento,4,110.0,Sim,Não,"R$ 5.680,00",370.0
+226,Cohama,Apartamento,4,120.0,Sim,Sim,"R$ 3.020,00",520.0
+227,Centro,Apartamento,3,92.0,Sim,Não,"R$ 2.160,00",430.0
+228,Ponta d'Areia,Apartamento,4,122.0,Não,Não,"R$ 6.130,00",300.0
+229,Calhau,Kitnet,1,21.0,Não,Não,"R$ 1.130,00",490.0
+230,Cohab,Apartamento,3,83.0,Não,Não,"R$ 1.310,00",420.0
+231,Cohab,Apartamento,1,,Sim,Sim,"R$ 1.170,00",310.0
+232,Calhau,Casa,2,80.0,Não,Não,"R$ 3.340,00",0.0
+233,Cohab,Casa,1,52.0,Não,Não,"R$ 840,00",0.0
+234,Cohama,Apartamento,4,145.0,Não,Sim,"R$ 3.110,00",320.0
+235,Ponta d'Areia,Kitnet,1,35.0,Sim,Sim,"R$ 2.090,00",310.0
+236,Turu,Apartamento,1,51.0,Não,Não,"R$ 1.080,00",440.0
+237,Calhau,Apartamento,4,111.0,Não,Não,"R$ 4.360,00",450.0
+238,Turu,Kitnet,1,25.0,Sim,Não,"R$ 880,00",390.0
+239,Cohama,Casa,1,59.0,Não,Não,"R$ 1.780,00",
+240,Renascenca,Casa,4,85.0,Sim,Não,"R$ 4.520,00",0.0
+241,Cohab,Apartamento,3,93.0,Não,Não,"R$ 1.670,00",410.0
+242,Anil,Kitnet,1,29.0,Não,Não,"R$ 570,00",280.0
+243,Turu,Apartamento,1,51.0,Não,Não,"R$ 1.120,00",290.0
+243,Turu,Apartamento,1,51.0,Não,Não,"R$ 1.120,00",290.0
+244,Calhau,Casa,2,77.0,Não,Não,"R$ 3.090,00",0.0
+245,Cohama,Apartamento,4,96.0,Não,Sim,"R$ 2.280,00",390.0
+246,Centro,Apartamento,3,97.0,Não,Não,"R$ 1.940,00",450.0
+247,Turu,Apartamento,4,116.0,Não,Sim,"R$ 2.900,00",560.0
+248,Calhau,Apartamento,1,55.0,Não,Não,"R$ 2.330,00",280.0
+248,Calhau,Apartamento,1,55.0,Não,Não,"R$ 2.330,00",280.0
+249,Turu,Casa,2,76.0,Não,Sim,"R$ 1.850,00",0.0
+250,Anil,Apartamento,4,124.0,Não,Sim,"R$ 1.910,00",320.0
+251,Ponta da Areia,Apartamento,3,89.0,Sim,Sim,"R$ 4.050,00",310.0
+252,Anil,Kitnet,10,25.0,Não,Não,"R$ 580,00",210.0
+253,Ponta d'Areia,Casa,1,44.0,Não,Não,"R$ 2.150,00",0.0
+254,Turu,Apartamento,1,48.0,Sim,Não,"R$ 1.350,00",310.0
+255,Ponta d'Areia,Apartamento,1,53.0,Não,Não,"R$ 2.340,00",310.0
+256,Anil,Apartamento,2,60.0,Sim,Não,"R$ 1.080,00",290.0
+257,Ponta da Areia,Apartamento,4,95.0,Sim,Sim,"R$ 4.860,00",570.0
+258,Calhau,Casa,4,101.0,Não,Não,"R$ 4.220,00",0.0
+259,Centro,Apartamento,4,115.0,Sim,Sim,"R$ 2.480,00",250.0
+260,Centro,Apartamento,1,45.0,Não,Sim,"R$ 810,00",440.0
+261,Cohab,Apartamento,4,,Não,Não,"R$ 1.660,00",370.0
+262,Cohama,Casa,4,122.0,Sim,Não,"R$ 4.770,00",0.0
+263,Turu,Apartamento,3,91.0,Não,Sim,"R$ 1.810,00",510.0
+264,Ponta d'Areia,Apartamento,1,47.0,nao,Não,"R$ 2.160,00",440.0
+265,Anil,Apartamento,2,63.0,Não,Não,"R$ 1.210,00",380.0
+266,Cohama,Casa,4,119.0,Não,Não,"R$ 2.960,00",0.0
+267,Turu,Apartamento,1,44.0,Não,Sim,"R$ 1.130,00",560.0
+268,Ponta d'Areia,Kitnet,1,32.0,Sim,Sim,"R$ 1.670,00",690.0
+269,Renascença,Apartamento,1,47.0,Sim,Não,"R$ 2.430,00",320.0
+270,Cohab,Casa,3,79.0,Sim,Sim,"R$ 1.940,00",0.0
+271,Calhau,Kitnet,1,35.0,Sim,Não,"R$ 2.280,00",430.0
+272,Cohab,Casa,3,135.0,nao,Não,"R$ 1.730,00",0.0
+273,Renascença,Kitnet,1,38.0,Não,Não,"R$ 1.780,00",360.0
+274,Renascença,Casa,2,74.0,Não,Sim,"R$ 2.770,00",0.0
+275,Anil,Casa,3,86.0,Sim,Não,"R$ 1.800,00",0.0
+276,Turu,Apartamento,3,97.0,Não,Não,"R$ 2.060,00",490.0
+277,Calhau,Apartamento,2,76.0,Sim,Sim,"R$ 3.990,00",510.0
+278,Centro,Apartamento,4,117.0,Não,Não,"R$ 2.290,00",
+279,Cohab,Kitnet,1,42.0,Sim,Não,"R$ 1.090,00",320.0
+280,Turu,Kitnet,1,26.0,Não,Não,"R$ 590,00",610.0
+281,Turu,Apartamento,3,97.0,Sim,Sim,"R$ 2.780,00",320.0
+282,Calhau,Apartamento,4,103.0,Não,Não,"R$ 4.050,00",480.0
+283,Centro,Apartamento,2,78.0,Não,Sim,"R$ 1.150,00",390.0
+284,Cohama,Apartamento,1,40.0,Sim,Sim,"R$ 1.570,00",300.0
+285,Centro,Casa,4,,Não,Não,"R$ 1.940,00",0.0
+286,Cohab,Casa,3,100.0,Não,Sim,"R$ 1.710,00",0.0
+287,Calhau,Apartamento,1,44.0,Não,Não,"R$ 1.900,00",220.0
+288,Renascença,Apartamento,4,107.0,Sim,Não,"R$ 4.570,00",430.0
+289,Cohab,Apartamento,2,,Não,Não,"R$ 1.020,00",230.0
+290,Cohama,Apartamento,3,96.0,Não,Sim,"R$ 2.390,00",310.0
+291,Turu,Apartamento,1,49.0,Não,Sim,"R$ 1.420,00",440.0
+292,Anil,Apartamento,3,117.0,Não,Não,"R$ 1.700,00",400.0
+293,Renascenca,Apartamento,3,70.0,Não,Não,"R$ 3.350,00",270.0
+294,Cohama,Casa,2,65.0,Sim,Sim,"R$ 1.890,00",0.0
+295,Centro,Apartamento,4,145.0,Não,Não,"R$ 2.110,00",450.0
+296,Centro,Apartamento,1,48.0,sim,Sim,"R$ 1.400,00",190.0
+297,Turu,Kitnet,1,40.0,nao,Não,"R$ 910,00",250.0
+298,Centro,Kitnet,1,37.0,Não,Sim,"R$ 970,00",630.0
+299,Cohama,Kitnet,1,32.0,Não,Sim,"R$ 960,00",280.0
+300,Ponta d'Areia,Apartamento,2,69.0,Não,Sim,"R$ 3.040,00",480.0
+301,Turu,Casa,2,68.0,Não,Sim,"R$ 1.450,00",0.0
+302,Cohab,Apartamento,2,80.0,Não,Não,"R$ 1.710,00",
+303,Renascença,Kitnet,1,27.0,Sim,Sim,"R$ 1.730,00",260.0
+304,Renascença,Apartamento,4,119.0,Não,Não,"R$ 4.140,00",420.0
+305,Ponta d'Areia,Kitnet,1,28.0,Não,Não,"R$ 1.420,00",340.0
+306,Ponta d'Areia,Apartamento,3,87.0,Sim,Não,"R$ 3.160,00",
+307,Renascenca,Casa,4,101.0,Não,Sim,"R$ 3.650,00",0.0
+308,Cohab,Casa,3,94.0,Não,Não,"R$ 1.440,00",
+309,Cohab,Apartamento,4,117.0,Sim,Não,"R$ 2.370,00",300.0
+310,Renascença,Apartamento,4,119.0,Sim,Não,"R$ 5.810,00",
+311,Ponta d'Areia,Casa,4,132.0,Não,Sim,"R$ 6.030,00",0.0
+312,Anil,Casa,2,67.0,Sim,Não,"R$ 1.310,00",0.0
+313,Turu,Casa,4,120.0,Sim,Não,"R$ 3.040,00",0.0
+314,Anil,Apartamento,2,71.0,Sim,Sim,"R$ 1.350,00",330.0
+315,Anil,Kitnet,1,31.0,Não,Não,"R$ 540,00",410.0
+316,Renascença,Casa,3,111.0,nao,Sim,"R$ 3.350,00",0.0
+317,Ponta d'Areia,Apartamento,2,78.0,Sim,Não,"R$ 4.520,00",210.0
+318,Turu,Casa,10,44.0,Não,Sim,"R$ 980,00",0.0
+319,Cohama,Apartamento,1,47.0,Não,Sim,"R$ 1.430,00",250.0
+320,Turu,Apartamento,2,59.0,Não,Não,"R$ 1.420,00",590.0
